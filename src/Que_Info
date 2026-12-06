@@ -369,8 +369,6 @@ Note: Kisi v code me T.C. 2^n hai to TLE error dega hi dega, so usko DP se solve
 12. Fraction_In_Opps     *       ==>H.W.
 13. Inheritance          *
 
-
-
 ============================================ 17th & 18th (Linked List) ======================================
 ----------------------------------------------- 17th (Linked List-I) ----------------------------------------
 1.1. NodeOfLinkedList
@@ -380,18 +378,18 @@ Note: Kisi v code me T.C. 2^n hai to TLE error dega hi dega, so usko DP se solve
 3.1. Middle of Linked List              ***         [https://www.geeksforgeeks.org/problems/finding-middle-element-in-a-linked-list/1]
   2. Delete Middle of Linked List       ***         [https://www.geeksforgeeks.org/problems/delete-middle-of-linked-list/1 ]
   3. Kth from End of Linked List        **          [https://www.geeksforgeeks.org/problems/nth-node-from-end-of-linked-list/1]
-  4. LC19_RemoveNthNodeFromEndOfList    **          [L.C.19. Remove Nth Node From End of List]          =>4:29:00
-
-  ------------revise from here------------
-7. LC1721_SwappingNodes                             [L.C. 1721. Swapping Nodes in a Linked List]
-8. Intersection_Of_Two_LL : => L.C. 160
-9. DetectLoop   [LC. 141. Linked List Cycle
-                 Or, https://www.geeksforgeeks.org/problems/detect-loop-in-linked-list/1 ]
-10. https://www.geeksforgeeks.org/problems/find-the-first-node-of-loop-in-linked-list--170645/1
-11. RemoveDuplicates   [LC.83. Remove Duplicates from Sorted List]
-                 Or,   [ https://www.geeksforgeeks.org/problems/remove-duplicate-element-from-sorted-linked-list/1 ]
+  4. LC19_RemoveNthNodeFromEndOfList    **          [LC.19. Remove Nth Node From End of List]          =>4:29:00
+7. LC1721_SwappingNodes                  ***        [LC. 1721. Swapping Nodes in a Linked List]
+8. Intersection_Of_Two_LL                ***        [LC.160. Intersection of Two Linked Lists]
+   Intersection_Of_Two_LL_WithoutLength     ***
+9. DetectLoop                        ***            [LC.141. Linked List Cycle]
+                                                    [https://www.geeksforgeeks.org/problems/detect-loop-in-linked-list/1]
+10. FirstNodeOfLoopInLL                     **      [https://www.geeksforgeeks.org/problems/find-the-first-node-of-loop-in-linked-list--170645/1]
+                                                    [LC.142. Linked List Cycle II]
+11. RemoveDuplicates                         **     [LC.83. Remove Duplicates from Sorted List]     =>See code again
+                                             **     [https://www.geeksforgeeks.org/problems/remove-duplicate-element-from-sorted-linked-list/1]
 12. RemoveDuplicates_II     [LC.82. Remove Duplicates from Sorted List II]
-13. RotateList  =>   Rotate Right [LC. 61. Rotate List]
+13. RotateList  =>   Rotate Right [LC.61. Rotate List]
                      Rotate left  [ https://www.geeksforgeeks.org/problems/rotate-a-linked-list/1 ]         ==> H.W.
 14.
 
