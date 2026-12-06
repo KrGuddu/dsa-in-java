@@ -381,7 +381,9 @@ Note: Kisi v code me T.C. 2^n hai to TLE error dega hi dega, so usko DP se solve
   2. Delete Middle of Linked List       ***         [https://www.geeksforgeeks.org/problems/delete-middle-of-linked-list/1 ]
   3. Kth from End of Linked List        **          [https://www.geeksforgeeks.org/problems/nth-node-from-end-of-linked-list/1]
   4. LC19_RemoveNthNodeFromEndOfList    **          [L.C.19. Remove Nth Node From End of List]          =>4:29:00
-7. L.C. 1721. Swapping Nodes in a Linked List
+
+  ------------revise from here------------
+7. LC1721_SwappingNodes                             [L.C. 1721. Swapping Nodes in a Linked List]
 8. Intersection_Of_Two_LL : => L.C. 160
 9. DetectLoop   [LC. 141. Linked List Cycle
                  Or, https://www.geeksforgeeks.org/problems/detect-loop-in-linked-list/1 ]
