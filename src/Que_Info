@@ -397,12 +397,12 @@ Note: Kisi v code me T.C. 2^n hai to TLE error dega hi dega, so usko DP se solve
 ----------------------------------------------- 18th (Linked List-II) ---------------------------------------
 15. Merge_Two_Sorted_Lists             **           [LC.21. Merge Two Sorted Lists]
                                                     [https://www.geeksforgeeks.org/problems/merge-two-sorted-linked-lists/1]
-16. Merge_Sort_for_LinkedList   [https://www.geeksforgeeks.org/problems/sort-a-linked-list/1]
-                                [LC. 148. Sort List]        ==>Check code   =>H.W.
-17. LC.86. PartitionList
-    https://www.geeksforgeeks.org/problems/partition-a-linked-list-around-a-given-value/1           ==>H.W.
-18. https://www.geeksforgeeks.org/problems/segregate-even-and-odd-nodes-in-a-linked-list5035/1          => isme even ko pahle and odd ko last me rakhna hai
-19. LC.328. Odd Even Linked List       => Isme even index ko pahle and odd index ko last me rakhna hai.        ==>H.W.
+16. Merge_Sort_for_LinkedList          ***          [https://www.geeksforgeeks.org/problems/sort-a-linked-list/1]       =>Approach: Divide and Conquer (Merge Sort)
+                                       ****         [LC.148. Sort List]
+17. PartitionList                       **          [LC.86. PartitionList]
+    PartitionList_GFG                   ***         [https://www.geeksforgeeks.org/problems/partition-a-linked-list-around-a-given-value/1]
+18. Segregate_Even_Odd_Nodes_In_LL      *           [https://www.geeksforgeeks.org/problems/segregate-even-and-odd-nodes-in-a-linked-list5035/1]
+19. OddEvenLL                           **          [LC.328. Odd Even Linked List]     ==>H.W.
 20. LC.24. Swap Nodes in Pairs
 21. ReverseLL       => [LC. 206. Reverse Linked List]
                        [https://www.geeksforgeeks.org/problems/reverse-a-linked-list/1 ]
