@@ -403,9 +403,10 @@ Note: Kisi v code me T.C. 2^n hai to TLE error dega hi dega, so usko DP se solve
     PartitionList_GFG                   ***         [https://www.geeksforgeeks.org/problems/partition-a-linked-list-around-a-given-value/1]
 18. Segregate_Even_Odd_Nodes_In_LL      *           [https://www.geeksforgeeks.org/problems/segregate-even-and-odd-nodes-in-a-linked-list5035/1]
 19. OddEvenLL                           **          [LC.328. Odd Even Linked List]     ==>H.W.
-20. LC.24. Swap Nodes in Pairs
-21. ReverseLL       => [LC. 206. Reverse Linked List]
-                       [https://www.geeksforgeeks.org/problems/reverse-a-linked-list/1 ]
+20. Swap_Nodes_In_Pairs                 **          [LC.24. Swap Nodes in Pairs]    =>Must Complete 2nd method
+                                                    [https://www.geeksforgeeks.org/problems/pairwise-swap-elements-of-a-linked-list-by-swapping-data/1]
+21. ReverseLL                           **          [LC. 206. Reverse Linked List]
+                                                    [https://www.geeksforgeeks.org/problems/reverse-a-linked-list/1]
 22. isPalindrome_InLL       [LC.234. Palindrome Linked List]
                             [https://www.geeksforgeeks.org/problems/check-if-linked-list-is-pallindrome/1]
 23. LC.2130. Maximum Twin Sum of a Linked List          ==>H.W.
