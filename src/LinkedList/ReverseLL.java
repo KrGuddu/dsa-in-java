@@ -1,8 +1,8 @@
-/* Solution Steps (2nd method):
+/* Solution logic (2nd method):
 1. Create 3-pointers previous, current, forward and initialize curr on head and prev & fwd on null
 2. Run loop until curr not reach at null
     1. Move fwd pointer on current.next =>taki ye bachhe hue node ko store/remember karke rakhe nhi to remaining list khoo jayega.
-    2. Break & Add: connect curr to frwd
+    2. Break & Add: connect curr to fwd
     3. Move all three pointers a step ahead (No need to move fwd b/q fwd ka kam (fwd=curr.next) kar dega)
         1. firstly, move prev to curr
         2. then move curr to fwd
