@@ -407,10 +407,12 @@ Note: Kisi v code me T.C. 2^n hai to TLE error dega hi dega, so usko DP se solve
                                                     [https://www.geeksforgeeks.org/problems/pairwise-swap-elements-of-a-linked-list-by-swapping-data/1]
 21. ReverseLL                           **          [LC. 206. Reverse Linked List]
                                                     [https://www.geeksforgeeks.org/problems/reverse-a-linked-list/1]
-22. isPalindrome_InLL       [LC.234. Palindrome Linked List]
-                            [https://www.geeksforgeeks.org/problems/check-if-linked-list-is-pallindrome/1]
-23. LC.2130. Maximum Twin Sum of a Linked List          ==>H.W.
-24. LC.143. Reorder List                                ==>H.W.
+22. isPalindrome_InLL                  **           [LC.234. Palindrome Linked List]
+                                                    [https://www.geeksforgeeks.org/problems/check-if-linked-list-is-pallindrome/1]
+23. MaximumTwinSumOfLL                 **           [LC.2130. Maximum Twin Sum of a Linked List]
+Extra: PairSumCountInTwoLL   =>[Approach: HashMap]  [https://www.geeksforgeeks.org/problems/count-pairs-whose-sum-is-equal-to-x/1]      =>Avi ke liye rahne do
+24. ReorderList                         **          [LC.143. Reorder List]
+                                         *          [https://www.geeksforgeeks.org/problems/rearrange-linked-list-in-place/1]
 25. Merge_K_Sorted_LL       [https://www.geeksforgeeks.org/problems/merge-k-sorted-linked-lists/1]
                             [LC.23. Merge k Sorted Lists]
 26. Reverse_Sublist_Of_LL   [LC.92. Reverse Linked List II]
