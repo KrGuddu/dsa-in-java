@@ -47,5 +47,6 @@ INSERTION IN SINGLY LINKED LIST
     - SC = O(1) means auxiliary space, excluding the newly created node.
     - If we count the memory required for the new node, each insertion requires O(1) additional memory.
 
----------------
+
+--------------- Linked List-------------
 Jab ham do list ko Merge karte hai to TC:O(n+m) hota hai.
