@@ -34,5 +34,6 @@ public class DetectLoop {                                   //Detect cycle and h
 }
 
 
+//Agar circular linked-list present hai to fast kisi na kisi point par slow par pahuchega-hi-pahuchega means slow==fast hai to cycle present hai otherwise present nhi hai.
 //Agar fast ya fast.next kavi null tak pahucha hi nhi means koe ayesa node maujud hai jaha se wo loop/cycle bana rha ho. and agr fast slow se 2x se badh rha ho to fast and slow kisi na kisi point par milgega hi milega jaha se loo create ho rha ho, agar ayesa hai to true return karege otherwise false return karege.
 //Why fast move with 2x ? why not 3x, 5x ? ==>> mai fast ko 3x ya 5x etc se v badha skte hai to cycle bala code to chal jayega [bass 3x ke liye (fast != null && fast.next != null && fast.next.next != null) karne hoge, similaryly 5x ke liye v]. But jab cycle/loop linked-list na ho to uss condition me kavi condition change karne hoge. isiliye hame fast ko 2x se move karna hi best hota hai.
