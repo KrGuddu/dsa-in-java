@@ -135,40 +135,40 @@ Carry remains 1, so append a new node: 0 -> 0 -> 0 -> 1
 Reverse: 1 -> 0 -> 0 -> 0
  */
 
-package LinkedList;
-
-public class Add_1_To_LL_Number {
-    static Node reverse(Node head) {            //Reverse linked list iteratively
-        Node prev = null;
-        Node curr = head;
-
-        while (curr != null) {
-            Node fwd = curr.next;               // Save next node
-            curr.next = prev;                   // Reverse link
-            prev = curr;                        // Move prev
-            curr = fwd;                         // Move curr
-        }
-        return prev;                            // New head
-    }
-
-    public Node addOne(Node head) {
-        head = reverse(head);                   //Step 1: Reverse the list
-
-        Node curr = head;
-        Node last = null;
-        int carry = 1;                          // Add 1
-
-        while (curr != null && carry > 0) {     //Step 2: Propagate carry
-            int sum = curr.data + carry;
-            curr.data = sum % 10;               // Update digit
-            carry = sum / 10;                   // Update carry
-
-            last = curr;
-            curr = curr.next;
-        }
-        if (carry > 0) {                        //Step 3: Add new node if carry remains
-            last.next = new Node(carry);
-        }
-        return reverse(head);                   //Step 4: Restore original order
-    }
-}
+//package LinkedList;
+//
+//public class Add_1_To_LL_Number {
+//    static Node reverse(Node head) {            //Reverse linked list iteratively
+//        Node prev = null;
+//        Node curr = head;
+//
+//        while (curr != null) {
+//            Node fwd = curr.next;               // Save next node
+//            curr.next = prev;                   // Reverse link
+//            prev = curr;                        // Move prev
+//            curr = fwd;                         // Move curr
+//        }
+//        return prev;                            // New head
+//    }
+//
+//    public Node addOne(Node head) {
+//        head = reverse(head);                   //Step 1: Reverse the list
+//
+//        Node curr = head;
+//        Node last = null;
+//        int carry = 1;                          // Add 1
+//
+//        while (curr != null && carry > 0) {     //Step 2: Propagate carry
+//            int sum = curr.data + carry;
+//            curr.data = sum % 10;               // Update digit
+//            carry = sum / 10;                   // Update carry
+//
+//            last = curr;
+//            curr = curr.next;
+//        }
+//        if (carry > 0) {                        //Step 3: Add new node if carry remains
+//            last.next = new Node(carry);
+//        }
+//        return reverse(head);                   //Step 4: Restore original order
+//    }
+//}
