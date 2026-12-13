@@ -428,7 +428,7 @@ Note: [LC21: Merge two list, LC23: Merge multiple list]
    3. Check_LL_Is_Circular                 **       [https://www.geeksforgeeks.org/problems/circular-linked-list/1]
 24. SinglyToCircular_LL         =>convert singly linked list into circular linked list            => 4:07:00          =>>H.W.
 25. Split_LL_Into_Halves                **          [https://www.geeksforgeeks.org/problems/split-a-circular-linked-list-into-two-halves/1]           =>After (4:07:00)
-                                                    [LC.725. Split Linked List in Parts]        ==>>Ignore this(Headache question)  =>Pending
+                                                    [LC.725. Split Linked List in Parts]       =>Pending     ==>>Ignore this(Headache question)
 26. Deletion_And_Reverse_In_LL
     Deletion_And_Reverse_In_LL2       *****         [https://www.geeksforgeeks.org/problems/deletion-and-reverse-in-linked-list/1]            ==>H.W.         => 4:15:00       ==>check again both solution
 
