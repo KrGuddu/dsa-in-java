@@ -50,3 +50,149 @@ INSERTION IN SINGLY LINKED LIST
 
 --------------- Linked List-------------
 Jab ham do list ko Merge karte hai to TC:O(n+m) hota hai.
+
+
+
+============================ Circular Linked-List ===============================================
+Ref: https://www.nxtwave.in/blog/articles/circular-linked-list-in-data-structure
+--------------------------- Mathematical formula ------------------------------
+Circular Linked List: Circular Linked List ke questions solve karte waqt kuch important rules yaad rakho. Ye traversal, insertion, deletion, searching aur reversing sab mein kaam aayenge.
+
+1. Basic Structure:
+head → node → node → node → ... → node → node → tail
+               ↑                                  |
+               |__________________________________|
+
+- Last node ka next = head hota hai.
+- Kisi bhi node ka next normally null nahi hota (valid non-empty circular list mein).
+- head first node ko point karta hai.
+- Traversal ek complete cycle ke baad dobara head par aata hai.
+
+2. Most Important Conditions
+    Purpose	                    Condition
+    Check empty list	        head == null
+    Check single node	        head.next == head
+    Traversal	                temp != head
+    Reach last node	            temp.next == head
+    Last node	                last.next == head
+    Single node deletion	    head.next == head
+
+
+3. Traversal: 2-Methods
+Method 1: First node separately print
+Method 2: Last node separately print
+
+4. Find Last Node: Circular Linked List mein last node find karne ke liye temp.next == head condition use hoti hai.
+
+5. Important Edge Cases
+Har operation likhte waqt in cases ko consider karo:
+    Case	                Linked List
+    Empty	                head = null
+    Single node	            10 → 10
+    Two nodes	            10 → 20 → 10
+    Multiple nodes	        10 → 20 → 30 → 10
+
+
+6. Circular vs Normal Linked List
+    Feature	                    Singly Linked List	        Circular Linked List
+    Last node next	            null	                    head
+    Traversal stop	            temp == null	            temp == head
+    Last node condition	        temp.next == null	        temp.next == head
+    Infinite loop risk	        Low	                        High
+    Single node	                next = null	                next = head
+
+
+7. Common Coding Mistakes
+Mistake 1: Using normal linked list condition
+           while (temp != null)            =>Circular list mein ye infinite loop kar sakta hai.
+
+Mistake 2: Forgetting empty list
+           if (head == null) return;       =>head.data access karne se pehle check karo.
+
+Mistake 3: Infinite traversal
+           Har traversal mein termination condition carefully likho. head par wapas aane ke baad loop stop hona chahiye.
+
+
+## Quick Revision Cheat Sheet
+1. Empty list       [head == null]
+2. Single node      [head.next == head]
+3. Traverse complete list
+    Node temp = head;
+    do {
+        // Process current node
+        temp = temp.next;
+    } while (temp != head);
+
+
+4. Find last node
+    Node temp = head;
+    while (temp.next != head) {
+        temp = temp.next;
+    }
+
+5. Last node     [temp.next == head]
+
+Important: do-while Circular Linked List traversal ke liye particularly useful hai, kyunki ye body ko at least ek baar execute karta hai. Isliye single-node list bhi correctly handle hoti hai (empty list ka check phir bhi zaroori hai).
+
+-----------
+## Traversal ka universal formula
+    if (head == null) return;
+    Node temp = head;
+    do {
+        // Process current node
+        temp = temp.next;
+    } while (temp != head);
+
+
+## Most important concept
+Normal Linked List                  => [temp != null]
+Circular Linked List                => [temp != head]
+Circular Linked List - Last node    => [temp.next == head]
+
+
+---------------- Circular linked-list -----------
+1. Number of Nodes (N) : Agar head se traversal karke dobara head par pahunchte hain, toh jitne nodes visit hue wahi total nodes hain.
+N = Total nodes visited
+
+2. Circular Traversal – Position Formula
+Agar starting position 1 hai aur hame k steps move karna hai:
+New Position = ((i-1+k) mod N)+1
+
+Where:
+- i = Current position
+- k = Number of steps
+- N = Total nodes
+
+Example: 5 nodes hain, position 4 se 3 steps aage jaana hai.
+New position = ((4-1+3) mod 5)+1
+             = 2
+3. Circular Linked List – Important Modulo Formula
+Position = (k modN)
+
+Zero-based indexing mein k steps move karne ke liye.
+
+Example: N = 5, k = 12
+12 mod 5 = 2
+
+Matlab 12 steps move karna aur 2 steps move karna equivalent hai.
+
+4. Circular Linked List Coding Cheat Sheet
+    Operation	                                Important formula / condition
+    Empty list	                                head == null
+    Single node	                                head.next == head
+    Last node	                                temp.next == head
+    Traversal stop	                            temp == head
+    Position after k steps (0-based)	        k % N
+    Next position (1-based)	                    (i % N) + 1
+    Previous position (1-based)	                ((i - 2 + N) % N) + 1
+
+Note: Ye modulo formulas circular indexing ke liye hain. Normal insertion/deletion mein pointer manipulation bhi karna hota hai.
+
+5. Ek important question
+Kya tumne jo formula suna tha, woh Josephus Problem wala tha?
+J(n,k) = (J(n-1,k)+k)\bmod n
+
+
+Ye Circular Linked List ka famous application hai, jisme har k-th person eliminate hota hai.
+
+=================================================================================================

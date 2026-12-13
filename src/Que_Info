@@ -379,58 +379,58 @@ Note: Kisi v code me T.C. 2^n hai to TLE error dega hi dega, so usko DP se solve
   2. Delete Middle of Linked List       ***         [https://www.geeksforgeeks.org/problems/delete-middle-of-linked-list/1 ]
   3. Kth from End of Linked List        **          [https://www.geeksforgeeks.org/problems/nth-node-from-end-of-linked-list/1]
   4. LC19_RemoveNthNodeFromEndOfList    **          [LC.19. Remove Nth Node From End of List]          =>4:29:00
-7. LC1721_SwappingNodes                  ***        [LC. 1721. Swapping Nodes in a Linked List]
-8. Intersection_Of_Two_LL                ***        [LC.160. Intersection of Two Linked Lists]
-   Intersection_Of_Two_LL_WithoutLength     ***
-9. DetectLoop                        ***            [LC.141. Linked List Cycle]
+4. LC1721_SwappingNodes                  ***        [LC. 1721. Swapping Nodes in a Linked List]
+5.1. Intersection_Of_Two_LL                ***      [LC.160. Intersection of Two Linked Lists]
+  2. Intersection_Of_Two_LL_WithoutLength     ***
+6. DetectLoop                        ***            [LC.141. Linked List Cycle]
                                                     [https://www.geeksforgeeks.org/problems/detect-loop-in-linked-list/1]
-10. FirstNodeOfLoopInLL                     **      [https://www.geeksforgeeks.org/problems/find-the-first-node-of-loop-in-linked-list--170645/1]
+7. FirstNodeOfLoopInLL                     **       [https://www.geeksforgeeks.org/problems/find-the-first-node-of-loop-in-linked-list--170645/1]
                                                     [LC.142. Linked List Cycle II]
-11. RemoveDuplicates                         **     [LC.83. Remove Duplicates from Sorted List]
+8. RemoveDuplicates                         **      [LC.83. Remove Duplicates from Sorted List]
                                              **     [https://www.geeksforgeeks.org/problems/remove-duplicate-element-from-sorted-linked-list/1]
-    RemoveDuplicates_II                      ***    [LC.82. Remove Duplicates from Sorted List II]
-13. RotateList          => Rotate Right    ***      [LC.61. Rotate List]        =>Circular rotation
-    RotateList_Left     => Rotate left     **       [https://www.geeksforgeeks.org/problems/rotate-a-linked-list/1]
-    RotateList_Left_GFG => Rotate left**   **       => Best for left rotation
-14. LC2326_SpiralMatrixIV                           [LC.2326. Spiral Matrix IV]         =>Pending/H.W.
+   RemoveDuplicates_II                      ***     [LC.82. Remove Duplicates from Sorted List II]
+9.1. RotateList          => Rotate Right    ***     [LC.61. Rotate List]        =>Circular rotation
+  2. RotateList_Left     => Rotate left     **      [https://www.geeksforgeeks.org/problems/rotate-a-linked-list/1]
+  3. RotateList_Left_GFG => Rotate left**   **      => Best for left rotation
+10. LC2326_SpiralMatrixIV                           [LC.2326. Spiral Matrix IV]         =>Pending/H.W.
 
 ----------------------------------------------- 18th (Linked List-II) ---------------------------------------
-15. Merge_Two_Sorted_Lists             **           [LC.21. Merge Two Sorted Lists]
+11. Merge_Two_Sorted_Lists             **           [LC.21. Merge Two Sorted Lists]
                                                     [https://www.geeksforgeeks.org/problems/merge-two-sorted-linked-lists/1]
-16. Merge_Sort_for_LinkedList          ***          [https://www.geeksforgeeks.org/problems/sort-a-linked-list/1]       =>Approach: Divide and Conquer (Merge Sort)
+12. Merge_Sort_for_LinkedList          ***          [https://www.geeksforgeeks.org/problems/sort-a-linked-list/1]       =>Approach: Divide and Conquer (Merge Sort)
                                        ****         [LC.148. Sort List]
-17. PartitionList                       **          [LC.86. PartitionList]
-    PartitionList_GFG                   ***         [https://www.geeksforgeeks.org/problems/partition-a-linked-list-around-a-given-value/1]
-18. Segregate_Even_Odd_Nodes_In_LL      *           [https://www.geeksforgeeks.org/problems/segregate-even-and-odd-nodes-in-a-linked-list5035/1]
-19. OddEvenLL                           **          [LC.328. Odd Even Linked List]     ==>H.W.
-20. Swap_Nodes_In_Pairs                 **          [LC.24. Swap Nodes in Pairs]    =>Must Complete 2nd method
+13.1. PartitionList                       **        [LC.86. PartitionList]
+   2. PartitionList_GFG                   ***       [https://www.geeksforgeeks.org/problems/partition-a-linked-list-around-a-given-value/1]
+14.1. Segregate_Even_Odd_Nodes_In_LL      *         [https://www.geeksforgeeks.org/problems/segregate-even-and-odd-nodes-in-a-linked-list5035/1]
+   2. OddEvenLL                           **        [LC.328. Odd Even Linked List]     ==>H.W.
+15. Swap_Nodes_In_Pairs                 **          [LC.24. Swap Nodes in Pairs]    =>Must Complete 2nd method
                                                     [https://www.geeksforgeeks.org/problems/pairwise-swap-elements-of-a-linked-list-by-swapping-data/1]
-21. ReverseLL                           **          [LC. 206. Reverse Linked List]
+16. ReverseLL                           **          [LC. 206. Reverse Linked List]
                                                     [https://www.geeksforgeeks.org/problems/reverse-a-linked-list/1]
-22. isPalindrome_InLL                  **           [LC.234. Palindrome Linked List]
+17. isPalindrome_InLL                  **           [LC.234. Palindrome Linked List]
                                                     [https://www.geeksforgeeks.org/problems/check-if-linked-list-is-pallindrome/1]
-23. MaximumTwinSumOfLL                 **           [LC.2130. Maximum Twin Sum of a Linked List]
+18. MaximumTwinSumOfLL                 **           [LC.2130. Maximum Twin Sum of a Linked List]
 Extra: PairSumCountInTwoLL   =>[Approach: HashMap]  [https://www.geeksforgeeks.org/problems/count-pairs-whose-sum-is-equal-to-x/1]      =>Avi ke liye rahne do
-24. ReorderList                         **          [LC.143. Reorder List]
+
+19. ReorderList                         **          [LC.143. Reorder List]
                                          *          [https://www.geeksforgeeks.org/problems/rearrange-linked-list-in-place/1]
-25. Merge_K_Sorted_LL                   **          [https://www.geeksforgeeks.org/problems/merge-k-sorted-linked-lists/1]
+20. Merge_K_Sorted_LL                   **          [https://www.geeksforgeeks.org/problems/merge-k-sorted-linked-lists/1]
                                        ***          [LC.23. Merge k Sorted Lists]
 Note: [LC21: Merge two list, LC23: Merge multiple list]
 
------------------revise from here
-26. Reverse_Sublist_Of_LL   [LC.92. Reverse Linked List II]
-                            [https://www.geeksforgeeks.org/problems/reverse-a-sublist-of-a-linked-list/1]
-27. https://www.geeksforgeeks.org/problems/add-1-to-a-number-represented-as-linked-list/1
-LC.2. Add Two Numbers         ==>>Pending
-
-28. Circular_LL_Traversal   [https://www.geeksforgeeks.org/problems/circular-linked-list-traversal/1]
-                            141. Linked List Cycle              =>Check this
-
-29. convert singly linked list into circular linked list        => 4:07:00          =>>H.W.
-30. https://www.geeksforgeeks.org/problems/split-a-circular-linked-list-into-two-halves/1           =>After (4:07:00)      =>H.W.
-31. LC.725. Split Linked List in Parts                      ==>>Ignore this(Headache question)
-
-32. Deletion_And_Reverse_In_LL  [https://www.geeksforgeeks.org/problems/deletion-and-reverse-in-linked-list/1]            ==>H.W.         => 4:15:00       ==>check again both solution
+21. Reverse_Sublist_Of_LL               ***         [LC.92. Reverse Linked List II]
+                                                    [https://www.geeksforgeeks.org/problems/reverse-a-sublist-of-a-linked-list/1]
+22.1. Add_1_To_LL_Number                **          [https://www.geeksforgeeks.org/problems/add-1-to-a-number-represented-as-linked-list/1]     =>RA
+   2. Add_2Numbers_In_LL_GFG            **          [https://www.geeksforgeeks.org/problems/add-two-numbers-represented-by-linked-lists/1]      =>RA
+   3. Add_2Numbers_In_LL_LC2            ***         [LC.2. Add Two Numbers]                                                                     =>RA
+23.1. Circular_LL_Traversal                         [https://www.geeksforgeeks.org/problems/circular-linked-list-traversal/1]
+   2. DetectLoop                                    [141. Linked List Cycle]
+   3. Check_LL_Is_Circular                 **       [https://www.geeksforgeeks.org/problems/circular-linked-list/1]
+24. SinglyToCircular_LL         =>convert singly linked list into circular linked list            => 4:07:00          =>>H.W.
+25. Split_LL_Into_Halves                **          [https://www.geeksforgeeks.org/problems/split-a-circular-linked-list-into-two-halves/1]           =>After (4:07:00)
+                                                    [LC.725. Split Linked List in Parts]        ==>>Ignore this(Headache question)  =>Pending
+26. Deletion_And_Reverse_In_LL
+    Deletion_And_Reverse_In_LL2       *****         [https://www.geeksforgeeks.org/problems/deletion-and-reverse-in-linked-list/1]            ==>H.W.         => 4:15:00       ==>check again both solution
 
 
 -------------------------------------------- Doubly ll (Start from 4:31:30) -----------------------------------------
