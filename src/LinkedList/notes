@@ -195,4 +195,21 @@ J(n,k) = (J(n-1,k)+k)\bmod n
 
 Ye Circular Linked List ka famous application hai, jisme har k-th person eliminate hota hai.
 
-=================================================================================================
+===================================== Min & Max Number of Nodes b/w Critical Points ============================================================
+Critical Point : Jaha par local minimum or local maximum mil jaye wo critical point hota hai.
+Local Maximum: Apne aaju and baaju se bada ho
+Local Minimum:  Apne aaju and basju se chhota ho
+
+Example:
+ll : 1 → 5 → 2 → 8 → 3 → 7 → 1
+
+Critical points:
+- 5 → Local Maximum
+- 2 → Local Minimum
+- 8 → Local Maximum
+- 3 → Local Minimum
+- 7 → Local Maximum
+
+Note: 1st and last node/index kavi v critical point nhi hoga (qki wo na to local maximum or na hi local minimum hoge. qki iske liye 3-pointers hote chahiye).
+
+==========================================
