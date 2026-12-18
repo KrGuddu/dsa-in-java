@@ -447,7 +447,7 @@ Note: [LC21: Merge two list, LC23: Merge multiple list]
 
 ============================================= 19th (Stacks) ================================================
 1. BasicSTLOfStacks
-2. PushAtBottom
+2. PushAtBottom                     [https://www.geeksforgeeks.org/problems/insert-an-element-at-the-bottom-of-a-stack/1]
 3. LL_Implementation_Of_Stack
 4. BalancedBrackets                 [https://www.geeksforgeeks.org/problems/parenthesis-checker2744/1]          =>revisions
                                     [LC.20. Valid Parentheses]
