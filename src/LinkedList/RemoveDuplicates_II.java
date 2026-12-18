@@ -33,63 +33,63 @@ t.next = null;      // Terminate final result
 //Note: Agar mujhe ayesa lage in future head change ho jaye to uss condition me ek dummy node create karte hai, is known as farzi node.
 
 
-package LinkedList;
-public class ListNode {
-     int val;
-     ListNode next;
-     ListNode() {}
-     ListNode(int val) { this.val = val; }
-     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
-}
-
-public class RemoveDuplicates_II {
-    //Optimized code     [TC: O(n), SC: O(1)]
-    public ListNode deleteDuplicates(ListNode head) {
-        ListNode dummy = new ListNode(-1);              // Step 1: Create a dummy node to handle head deletion cases.
-        ListNode t = dummy;                                 // Step 2: 't' maintains the last node of the final result.
-        ListNode i = head;                                  // Step 3: 'i' traverses the original linked list.
-
-        while (i != null) {                                 // Step 4: Traverse until all nodes are processed.
-            if (i.next == null || i.val != i.next.val) {    // Step 5: Check whether the current node is unique. // Case 1: i is the last node. // Case 2: Current value is different from the next node.
-                t.next = i;                                 // Connect the unique node to the result list.
-                t = i;                                      // Move 't' to the newly added node.
-                i = i.next;                                 // Move 'i' to the next node.
-            } else {                                        // Step 6: Duplicate found.
-                ListNode j = i.next;                        // 'j' starts from the next node of 'i'.
-                while (j != null && j.val == i.val) {       // Step 7: Skip all nodes having the same value as 'i'.
-                    j = j.next;
-                }
-                i = j;                                      // Step 8: Move 'i' to the first different node. // All nodes of the duplicate group are skipped.
-            }
-        }
-        t.next = null;               //Important            // Step 9: Terminate the result list. // Prevent unwanted connections to skipped duplicate nodes.
-        return dummy.next;                                  // Step 10: Return the actual head (ignore dummy node).
-    }
-
-
-    //Less optimized
+//package LinkedList;
+//public class ListNode {
+//     int val;
+//     ListNode next;
+//     ListNode() {}
+//     ListNode(int val) { this.val = val; }
+//     ListNode(int val, ListNode next) { this.val = val; this.next = next; }
+//}
+//
+//public class RemoveDuplicates_II {
+//    //Optimized code     [TC: O(n), SC: O(1)]
 //    public ListNode deleteDuplicates(ListNode head) {
-//        ListNode dummy = new ListNode(-1);
-//        ListNode t = dummy;
-//        ListNode i = head; // i will travel LL
-//        while(i != null){
-//            if(i.next==null || i.val != i.next.val){
-//                t.next = i;
-//                t = i;
-//                i = i.next;
-//            }
-//            else{ // i.val == i.next.val
-//                ListNode j = i.next;
-//                while(j!=null && j.val == i.val){
+//        ListNode dummy = new ListNode(-1);              // Step 1: Create a dummy node to handle head deletion cases.
+//        ListNode t = dummy;                                 // Step 2: 't' maintains the last node of the final result.
+//        ListNode i = head;                                  // Step 3: 'i' traverses the original linked list.
+//
+//        while (i != null) {                                 // Step 4: Traverse until all nodes are processed.
+//            if (i.next == null || i.val != i.next.val) {    // Step 5: Check whether the current node is unique. // Case 1: i is the last node. // Case 2: Current value is different from the next node.
+//                t.next = i;                                 // Connect the unique node to the result list.
+//                t = i;                                      // Move 't' to the newly added node.
+//                i = i.next;                                 // Move 'i' to the next node.
+//            } else {                                        // Step 6: Duplicate found.
+//                ListNode j = i.next;                        // 'j' starts from the next node of 'i'.
+//                while (j != null && j.val == i.val) {       // Step 7: Skip all nodes having the same value as 'i'.
 //                    j = j.next;
 //                }
-//                i = j;
+//                i = j;                                      // Step 8: Move 'i' to the first different node. // All nodes of the duplicate group are skipped.
 //            }
 //        }
-//        t.next = i;         //use t.next=null; instead of t.next=i;
-//        return dummy.next;
+//        t.next = null;               //Important            // Step 9: Terminate the result list. // Prevent unwanted connections to skipped duplicate nodes.
+//        return dummy.next;                                  // Step 10: Return the actual head (ignore dummy node).
 //    }
-}
+//
+//
+//    //Less optimized
+////    public ListNode deleteDuplicates(ListNode head) {
+////        ListNode dummy = new ListNode(-1);
+////        ListNode t = dummy;
+////        ListNode i = head; // i will travel LL
+////        while(i != null){
+////            if(i.next==null || i.val != i.next.val){
+////                t.next = i;
+////                t = i;
+////                i = i.next;
+////            }
+////            else{ // i.val == i.next.val
+////                ListNode j = i.next;
+////                while(j!=null && j.val == i.val){
+////                    j = j.next;
+////                }
+////                i = j;
+////            }
+////        }
+////        t.next = i;         //use t.next=null; instead of t.next=i;
+////        return dummy.next;
+////    }
+//}
 
 
 /* Why use t.next=null instead of t.next=i
