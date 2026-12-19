@@ -1,0 +1,17 @@
+## Why LinkedList for Stack?
+ArrayList/Array-based Stack mein capacity management ki zarurat ho sakti hai, whereas LinkedList dynamically nodes create karti hai.
+
+LinkedList mein:
+- push() → Insert at Head.
+- pop() → Delete at Head.
+- peek() → Return Head value.
+- size() → Return number of nodes.
+
+Important concept: LinkedList-based Stack mein Head hi Stack ka Top hota hai. Isliye Push aur Pop dono O(1) mein perform hote hain.
+
+## Complexity
+    Operation	    Time
+    Push	        O(1)
+    Pop	            O(1)
+    Peek	        O(1)
+    Size	        O(1)
