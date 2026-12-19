@@ -1,44 +1,12 @@
-//package Stacks;
-//import java.util.Stack;
-//
-//public class BalancedBrackets {
-//    public static void main(String[] args) {
-//
-//    }
-//
-//    static boolean isBalanced(String s) {
-//        int n = s.length();
-//        if(n%2 == 1) return false;              //means, odd hai to false return karo
-//        Stack<Character> st = new Stack<>();
-//
-//        for(int i=0;i<n;i++){
-//            char ch = s.charAt(i);
-//            if(ch=='(' || ch=='[' || ch=='{') st.push(ch);      //Also we can use isbalanced properties.
-//            else{           // ch closing bracket hua to
-//                if(st.size()==0) return false;          //If stacks is empty then return false.
-//                char top = st.peek();
-//                if(sameStyle(top,ch)) st.pop();
-//                else return false;
-//            }
-//        }
-//        return (st.size()==0);
-//    }
-//
-//    static boolean sameStyle(char a, char b) {
-//        if(a=='(' && b==')') return true;
-//        if(a=='[' && b==']') return true;
-//        if(a=='{' && b=='}') return true;
-//        return false;
-//    }
-//}
+/* Approach: Stack-based Parentheses Matching
 
+## Min logic: Ek stack create karo then stack me string characters ko push karo then stack and string ko compare karo agar valid hai to true otherwise false return karo.
 
-/* Balanced Brackets — Short Steps
-Main Idea:
+## Balanced Brackets (Main Idea):
 Opening bracket → push into Stack
 Closing bracket → top bracket se match karo
 
-Steps
+## Code logic:
 1. String ki length n check karo.
    - n odd → false
    - Even → continue.
@@ -57,23 +25,81 @@ Steps
    - Stack non-empty → false
 
 
-Example
-{[()]}
-{  → push
-[  → push
-(  → push
-)  → ( match → pop
-]  → [ match → pop
-}  → { match → pop
+## Dry Run
+Input:
+s = "{[()]}"
 
-Stack empty → Balanced → true
-One-line Revision
-Opening → Push | Closing → Peek + Match → Pop | Mismatch/Empty → False | End me Empty → True
+
+i	    ch	    Operation	        Stack (Bottom → Top)
+0	    {	    Push	            {
+1	    [	    Push	            { [
+2	    (	    Push	            { [ (
+3	    )	    Match, Pop	        { [
+4	    ]	    Match, Pop	        {
+5	    }	    Match, Pop	        Empty
+
+Final condition:
+return st.isEmpty();  // true
+
+Output: true
+
+
+## Important Test Cases
+Input	    Output	    Reason
+{[()]}	    true	    All brackets match
+()	        true	    Valid pair
+([)]	    false	    Incorrect order
+(((	        false	    Unclosed brackets
+)))	        false	    No opening bracket
+{[(])}	    false	    Mismatched brackets
+""""""	    true	    Empty string is balanced
+
+
+## Complexity Analysis
+Time:	O(n)	=> Each character processed once
+Space:	O(n)	=> Stack can store up to n/2 opening brackets
+
+## Why do we use Stack here?
+Because brackets must close in reverse order of opening.
+Example:
+Opening:  (  [  {
+Closing:  }  ]  )
+
+The last opened bracket { must close first. This is exactly the LIFO principle of Stack.
+
+One small optimization: sameStyle() can be replaced with direct conditions, but your helper method is perfectly fine and makes the code readable.
  */
 
 
+package Stacks;
+import java.util.Stack;
 
-/* Solution Tips:
-Stacks me opening bracket use karte jayege jaise hi closing bracket ayega to check karege ki jo current closing bracket hai uska opening bracket peek/top par hai ya nhi agar hai to usko stcks se bahar nikal denge and then next bracket ka kam karege(ye kam tab tak karege jabtak i/p string me closing bracket hoga, jaise hi savi bracket khatam ho jayege and stack empty ho jayege means savi bracket pair me the so true return karege.)
-Aur, gar nhi hai to loop wahi par terminate kar denge, and false return kar denge.
- */
+public class BalancedBrackets {
+    public boolean isBalanced(String s) {
+        int n = s.length();
+        if(n%2 == 1) return false;                              // Odd length cannot be balanced
+
+        Stack<Character> st = new Stack<>();
+
+        for(int i=0;i<n;i++){
+            char ch = s.charAt(i);
+            if(ch=='(' || ch=='[' || ch=='{') st.push(ch);      // Opening bracket: push into stack //Also we can use isbalanced properties.
+            else{ // ch closing bracket hua to
+                if(st.size()==0) return false;                  // No opening bracket available in stack     //or use: st.isEmpty()
+                char top = st.peek();                           // Check top opening bracket
+                if(sameStyle(top,ch)) st.pop();                 // Matching pair: remove opening bracket
+                else return false;
+            }
+        }
+        return (st.size()==0);                                  //or use: st.isEmpty()  // Stack must be empty at the end
+    }
+    static boolean sameStyle(char a, char b) {
+        if(a=='(' && b==')') return true;
+        if(a=='[' && b==']') return true;
+        if(a=='{' && b=='}') return true;
+        return false;
+    }
+}
+
+
+//Solution of Error mistake: Yaha single string('') use ho rha hai na ki back-tick(``).
