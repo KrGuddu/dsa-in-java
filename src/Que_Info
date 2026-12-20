@@ -457,14 +457,14 @@ Note: [LC21: Merge two list, LC23: Merge multiple list]
   3. RemoveAllAdjacentDuplicatesInStringII  [LC.1209. Remove All Adjacent Duplicates in String II]
   4. ConsecutiveCharacters                  [LC.1446. Consecutive Characters]
 
-  RepeatedCharacter     [https://www.geeksforgeeks.org/problems/repeated-character2058/1]
-  [https://www.geeksforgeeks.org/problems/geeks-and-the-string--170645/1]
-  [https://www.geeksforgeeks.org/problems/removing-consecutive-elements/1]
-  [https://www.geeksforgeeks.org/problems/three-consecutive-duplicates2434/1]
+  RepeatedCharacter                         [https://www.geeksforgeeks.org/problems/repeated-character2058/1]
+  RemoveConsecutiveTwoSame                  [https://www.geeksforgeeks.org/problems/geeks-and-the-string--170645/1]
+  RemovingConsecutiveElements               [https://www.geeksforgeeks.org/problems/removing-consecutive-elements/1]
+  RepeatedRemovalOf_3_ConsecutiveDuplicates [https://www.geeksforgeeks.org/problems/three-consecutive-duplicates2434/1]
 
-6. BaseBallGame                     [LC.682. Baseball Game]
-7. RemoveNodesFromLL                [LC.2487. Remove Nodes From Linked List]
-   RemoveNodesFromLL_2
+6. BaseBallGame                 **          [LC.682. Baseball Game]
+7. RemoveNodesFromLL            **          [LC.2487. Remove Nodes From Linked List]    =>Best
+   RemoveNodesFromLL_2          =>Delete this file
    RemoveNodesFromLL_3
 8. NextGreaterElement               [https://www.geeksforgeeks.org/problems/next-larger-element-1587115620/1]
    NextGreaterElement_BF
