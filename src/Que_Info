@@ -472,8 +472,9 @@ Note: [LC21: Merge two list, LC23: Merge multiple list]
      NextGreaterElementI_LC496              [LC.496. Next Greater Element I]        =>Using HashMap
   2. PreviousGreaterElement            **   [https://www.geeksforgeeks.org/problems/previous-greater-element/1]
   3. NextElementWithGreaterFrequency   **   [https://www.geeksforgeeks.org/problems/next-element-with-greater-frequency--170637/1]      =>Using HashMap
-9. StockSpanProblem                 [https://www.geeksforgeeks.org/problems/stock-span-problem-1587115621/1]
-10. CelebrityProblem                [https://www.geeksforgeeks.org/problems/the-celebrity-problem/1]
+9. StockSpanProblem                    **   [https://www.geeksforgeeks.org/problems/stock-span-problem-1587115621/1]
+   OnlineStockSpan                     *    [LC.901. Online Stock Span]
+10. CelebrityProblem                  ***   [https://www.geeksforgeeks.org/problems/the-celebrity-problem/1]    [LC.277. Find the Celebrity     =>Premium Access]
 11. VisiblePeopleInQueue            [LC.1944. Number of Visible People in a Queue]
 12. LC.84. Largest Rectangle in Histogram   [https://www.geeksforgeeks.org/problems/maximum-rectangular-area-in-a-histogram-1587115620/1]
 13. MaxRectangle                    [https://www.geeksforgeeks.org/problems/max-rectangle/1]
@@ -481,6 +482,10 @@ Note: [LC21: Merge two list, LC23: Merge multiple list]
 14. MinStack                        [LC.155. Min Stack]
     MinStack_2                      [https://www.geeksforgeeks.org/problems/get-minimum-element-from-stack/1]
 
+4:7:36
+4:10:25 => Isse hame previous greater element ki index store karane hai
+span = current index-previous index
+4:33:21
 ============================================= 20th (Queues) ================================================
 1. BasicSTLOfQueues
 2. TraversalInQueue             => complete this code
