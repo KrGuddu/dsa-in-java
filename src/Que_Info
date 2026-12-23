@@ -475,10 +475,12 @@ Note: [LC21: Merge two list, LC23: Merge multiple list]
 9. StockSpanProblem                    **   [https://www.geeksforgeeks.org/problems/stock-span-problem-1587115621/1]
    OnlineStockSpan                     *    [LC.901. Online Stock Span]
 10. CelebrityProblem                  ***   [https://www.geeksforgeeks.org/problems/the-celebrity-problem/1]    [LC.277. Find the Celebrity     =>Premium Access]
-11. VisiblePeopleInQueue            [LC.1944. Number of Visible People in a Queue]
-12. LC.84. Largest Rectangle in Histogram   [https://www.geeksforgeeks.org/problems/maximum-rectangular-area-in-a-histogram-1587115620/1]
-13. MaxRectangle                    [https://www.geeksforgeeks.org/problems/max-rectangle/1]
-                                    [LC.85. Maximal Rectangle]              => Try to solve this
+11. VisiblePeopleInQueue              **    [LC.1944. Number of Visible People in a Queue]
+                                            [https://www.geeksforgeeks.org/problems/maximum-people-visible-in-a-line/1]     =>Pending
+12. LargestRectangleInHistogram       ***   [LC.84. Largest Rectangle in Histogram]
+                                            [https://www.geeksforgeeks.org/problems/maximum-rectangular-area-in-a-histogram-1587115620/1]
+13. MaxRectangle                     ***    [https://www.geeksforgeeks.org/problems/max-rectangle/1]    =>Prefix sum ke baad isse solve kare    =>Related to LC.84
+    MaxRectangle_LC85                       [LC.85. Maximal Rectangle]
 14. MinStack                        [LC.155. Min Stack]
     MinStack_2                      [https://www.geeksforgeeks.org/problems/get-minimum-element-from-stack/1]
 
