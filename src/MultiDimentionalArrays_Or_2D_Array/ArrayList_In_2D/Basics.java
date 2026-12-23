@@ -1,3 +1,5 @@
+// arr[arr] is known as 2-D Array       =>Means: Array of Array is known as 2-D Arrays
+
 package MultiDimentionalArrays_Or_2D_Array.ArrayList_In_2D;
 import java.util.ArrayList;
 
