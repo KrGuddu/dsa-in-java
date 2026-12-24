@@ -1,3 +1,65 @@
+====================================== Basic things ===================================
+### Code explanation
+class Node {
+    int val;                // Stores the data
+    Node next;              // Stores reference of next node
+    Node(int val) {
+        this.val = val;     // Initialize node's value
+    }
+}
+
+Ye Java mein Node class hai, jo Linked List ka ek node represent karti hai.
+Linked List mein har node ke paas generally do cheezein hoti hain:
+1. val → Node ke andar stored data.
+2. next → Next node ka reference (address).
+
+
+# Constructor:
+Node(int val) {
+    this.val = val;
+}
+
+Jab bhi new Node create karoge, uski value initialize ho jayegi.
+
+
+### Node kaise create karte hain?
+Node a = new Node(10);
+Node b = new Node(20);
+Node c = new Node(30);
+
+
+Initially:
+a          b          c
+|          |          |
+v          v          v
+[10|null]  [20|null]  [30|null]
+
+
+Ab inhe connect karte hain:
+a.next = b;
+b.next = c;
+
+
+Final Linked List:
+a
+|
+v
+[10|next] -> [20|next] -> [30|null]
+
+
+### Important concepts
+    Code	                Meaning
+    int val	                Current node ka data
+    Node next	            Next node ka reference
+    Node(int val)	        Constructor
+    this.val = val	        Current object ki value initialize karna
+    new Node(10)	        New node create karna
+
+Remember: Node next ka matlab hai ki next variable kisi doosre Node object ka reference store karega.
+Ye Singly Linked List ka basic building block hai.
+
+
+============================================================================
 # Note: Recursive code ko kavi v null tak na jane de, null tak ane se pahle hi return kar do. like base case of linked-list:-
 if(head == null) return;
 

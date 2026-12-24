@@ -481,8 +481,8 @@ Note: [LC21: Merge two list, LC23: Merge multiple list]
                                             [https://www.geeksforgeeks.org/problems/maximum-rectangular-area-in-a-histogram-1587115620/1]
 13. MaxRectangle                     ***    [https://www.geeksforgeeks.org/problems/max-rectangle/1]    =>Prefix sum ke baad isse solve kare    =>Related to LC.84
     MaxRectangle_LC85                       [LC.85. Maximal Rectangle]
-14. MinStack                        [LC.155. Min Stack]
-    MinStack_2                      [https://www.geeksforgeeks.org/problems/get-minimum-element-from-stack/1]
+14. MinStack                         *      [LC.155. Min Stack]     =>RA
+    MinStack_2                       *      [https://www.geeksforgeeks.org/problems/get-minimum-element-from-stack/1]
 
 4:7:36
 4:10:25 => Isse hame previous greater element ki index store karane hai
@@ -490,13 +490,14 @@ span = current index-previous index
 4:33:21
 ============================================= 20th (Queues) ================================================
 1. BasicSTLOfQueues
-2. TraversalInQueue             => complete this code
+2. TraversalInQueue
 3. ReverseQueue                                 [https://www.geeksforgeeks.org/problems/queue-reversal/1]
-4. Reverse_First_K_Elements_In_Queue            [https://www.geeksforgeeks.org/problems/reverse-first-k-elements-of-queue/1]
-5. WinnerOfCircularGame         [LC.1823. Find the Winner of the Circular Game]     [https://www.geeksforgeeks.org/problems/josephus-problem/1]         ==>Bits manipulations
+4. Reverse_First_K_Elements_In_Queue      *     [https://www.geeksforgeeks.org/problems/reverse-first-k-elements-of-queue/1]
+5. WinnerOfCircularGame                   *     [LC.1823. Find the Winner of the Circular Game]
+                                                [https://www.geeksforgeeks.org/problems/josephus-problem/1]         ==>Bits manipulations
 6. MyQueue + LLImplementationOfQueue
-7. LC.232. Implement Queue using Stacks     ==>Also known as QueueFromStack
-8. LC.225. Implement Stack using Queues     ==>Also known as StackFromQueue
+7.1. ImplementQueueUsingStacks            *     [LC.232. Implement Queue using Stacks]  [https://www.geeksforgeeks.org/problems/queue-using-stack/1]    =>Must solve gfg problem   ==>Also known as QueueFromStack
+  2. ImplementStackUsingQueues                  [LC.225. Implement Stack using Queues]  [https://www.geeksforgeeks.org/problems/stack-using-queue/1]    =>Must solve gfg problem   ==>Also known as StackFromQueue
 9. RearrangeQueue                               [https://www.geeksforgeeks.org/problems/interleave-the-first-half-of-the-queue-with-second-half/1]
    RearrangeQueue_2
    RearrangeQueue_3
