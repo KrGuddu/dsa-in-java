@@ -14,14 +14,14 @@ public class MyQueue {
     Node head;
     Node tail;
     int size;
-    int peek(){
+    int peek(){                                     // Return front element
         if(size==0){
             System.out.println("Queue is Empty!");
             return -1;
         }
         return head.val;
     }
-    int remove(){
+    int remove(){                                   // Remove from front
         if(size==0){
             System.out.println("Queue is Empty!");
             return -1;
@@ -31,7 +31,7 @@ public class MyQueue {
         size--;
         return front;
     }
-    void add(int val){
+    void add(int val){                              // Insert at rear
         Node temp = new Node(val);
         if(size==0) head = tail = temp;             //size==0 and tail==null same thing
         else{
@@ -40,7 +40,7 @@ public class MyQueue {
         }
         size++;
     }
-    void display(){
+    void display(){                                 // Display all elements
         Node temp = head;
         while(temp!=null){
             System.out.print(temp.val+" ");
