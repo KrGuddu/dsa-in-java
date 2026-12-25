@@ -498,13 +498,16 @@ span = current index-previous index
 6. MyQueue + LLImplementationOfQueue
 7.1. ImplementQueueUsingStacks            *     [LC.232. Implement Queue using Stacks]  [https://www.geeksforgeeks.org/problems/queue-using-stack/1]    =>Must solve gfg problem   ==>Also known as QueueFromStack
   2. ImplementStackUsingQueues                  [LC.225. Implement Stack using Queues]  [https://www.geeksforgeeks.org/problems/stack-using-queue/1]    =>Must solve gfg problem   ==>Also known as StackFromQueue
-9. RearrangeQueue                               [https://www.geeksforgeeks.org/problems/interleave-the-first-half-of-the-queue-with-second-half/1]
-   RearrangeQueue_2
-   RearrangeQueue_3
-10. FirstNegativeInteger                        [https://www.geeksforgeeks.org/problems/first-negative-integer-in-every-window-of-size-k3345/1]
+9. RearrangeQueue
+   RearrangeQueue_2                         *
+   InterleaveFirstHalfOfQueueWithSecondHalf  ** [https://www.geeksforgeeks.org/problems/interleave-the-first-half-of-the-queue-with-second-half/1]
+10. FirstNegativeInteger                    **  [https://www.geeksforgeeks.org/problems/first-negative-integer-in-every-window-of-size-k3345/1]         =>RA
+11. CircularQueue       [LC.622. Design Circular Queue]
 
-CircularQueue
-
+queue me kab kaun sa loop lagayege
+https://www.geeksforgeeks.org/problems/operations-on-queue/1
+LC.899. Orderly Queue
+LC.406. Queue Reconstruction by Height
 ============================================= 21 (Binary Trees) ========================================================
 ---------------------------------------------- Part1 -------------------------------------------------------------
 1. Implementation
