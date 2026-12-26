@@ -504,6 +504,7 @@ span = current index-previous index
 10. FirstNegativeInteger                    **  [https://www.geeksforgeeks.org/problems/first-negative-integer-in-every-window-of-size-k3345/1]         =>RA
 11. CircularQueue       [LC.622. Design Circular Queue]
 
+
 queue me kab kaun sa loop lagayege
 https://www.geeksforgeeks.org/problems/operations-on-queue/1
 LC.899. Orderly Queue
