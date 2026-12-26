@@ -1,5 +1,4 @@
 package BinaryTrees;
-
 import java.util.ArrayList;
 import java.util.Collections;
 import java.util.LinkedList;
@@ -59,30 +58,30 @@ public class Implementation {
     }
 
 
-//    private static void kThLevel(Node root, int level, int k) {
-//        if(root==null) return;
-//        if(level==k) System.out.print(root.val+" ");
-//        kThLevel(root.left,level+1,k);      //root.left means ye root ki left subtree print karega na ki root ki left ko print karega.
-//        kThLevel(root.right,level+1,k);
-//    }
-//    private static void levelOrderLineWise(Node root) {
-//        Queue<Pair> q = new LinkedList<>();
-//        int currLevel = 0;
-//        q.add(new Pair(root,0));
-//        while(q.size()>0){
-//            Pair front = q.remove();
-//            Node node = front.node;
-//            int level = front.level;
-//            if(front.level!=currLevel){ // important
-//                currLevel++;
-//                System.out.println();
-//            }
-//            System.out.print(front.node.val+" ");
-//            if(node.left!=null) q.add(new Pair(node.left,level+1));
-//            if(node.right!=null) q.add(new Pair(node.right,level+1));
-//        }
-//        System.out.println();
-//    }
+    private static void kThLevel(Node root, int level, int k) {
+        if(root==null) return;
+        if(level==k) System.out.print(root.val+" ");
+        kThLevel(root.left,level+1,k);      //root.left means ye root ki left subtree print karega na ki root ki left ko print karega.
+        kThLevel(root.right,level+1,k);
+    }
+    private static void levelOrderLineWise(Node root) {
+        Queue<Pair> q = new LinkedList<>();
+        int currLevel = 0;
+        q.add(new Pair(root,0));
+        while(q.size()>0){
+            Pair front = q.remove();
+            Node node = front.node;
+            int level = front.level;
+            if(front.level!=currLevel){ // important
+                currLevel++;
+                System.out.println();
+            }
+            System.out.print(front.node.val+" ");
+            if(node.left!=null) q.add(new Pair(node.left,level+1));
+            if(node.right!=null) q.add(new Pair(node.right,level+1));
+        }
+        System.out.println();
+    }
     private static void levelOrder(Node root) {
         Queue<Node> q = new LinkedList<>();
         q.add(root);
@@ -95,57 +94,57 @@ public class Implementation {
         System.out.println();
     }
 
-//    private static int levels(Node root) { // kaam ki cheez
-//        if(root==null) return 0;
-//        return 1 + Math.max(levels(root.left),levels(root.right));
-//    }
+    private static int levels(Node root) { // kaam ki cheez
+        if(root==null) return 0;
+        return 1 + Math.max(levels(root.left),levels(root.right));
+    }
 
-//    private static int size(Node root) {
-//        if(root==null) return 0;
-//        // if(root.left==null && root.right==null) return 1;        =>This is leaf node   => Iska koe khash benefits nhi hai agar tree kafi bada hai to kavi kavi iska use pad skta hai.
-//
-////        int leftSize = size(root.left);
-////        int rightSize = size(root.right);
-////        return 1 + leftSize + rightSize;
-//
-//        return 1 + size(root.left) + size(root.right);
-//
-////        return (root==null) ? 0 : (1 + size(root.left) + size(root.right));     //using ternary operator
-//    }
+    private static int size(Node root) {
+        if(root==null) return 0;
+        // if(root.left==null && root.right==null) return 1;        =>This is leaf node   => Iska koe khash benefits nhi hai agar tree kafi bada hai to kavi kavi iska use pad skta hai.
 
-//    private static int sum(Node root) {
-//        if(root==null) return 0;
-//        return root.val + sum(root.left) + sum(root.right);
-//    }
+//        int leftSize = size(root.left);
+//        int rightSize = size(root.right);
+//        return 1 + leftSize + rightSize;
 
-//    private static int product(Node root) {     //self
-//        if(root==null) return 1;
-//        return root.val * product(root.left) * product(root.right);
-//    }
+        return 1 + size(root.left) + size(root.right);
 
-//    private static int max(Node root) {
-//        if(root==null) return Integer.MIN_VALUE;
-//        return Math.max(root.val,Math.max(max(root.left),max(root.right)));
-//    }
-//
-//    private static void preorder(Node root) {
-//        if(root==null) return;
-//        System.out.print(root.val+" ");
-//        preorder(root.left);
-//        preorder(root.right);
-//    }
-//    private static void inorder(Node root) {
-//        if(root==null) return;
-//        inorder(root.left);
-//        System.out.print(root.val+" ");
-//        inorder(root.right);
-//    }
-//    private static void postorder(Node root) {
-//        if(root==null) return;
-//        postorder(root.left);
-//        postorder(root.right);
-//        System.out.print(root.val+" ");
-//    }
+//        return (root==null) ? 0 : (1 + size(root.left) + size(root.right));     //using ternary operator
+    }
+
+    private static int sum(Node root) {
+        if(root==null) return 0;
+        return root.val + sum(root.left) + sum(root.right);
+    }
+
+    private static int product(Node root) {     //self
+        if(root==null) return 1;
+        return root.val * product(root.left) * product(root.right);
+    }
+
+    private static int max(Node root) {
+        if(root==null) return Integer.MIN_VALUE;
+        return Math.max(root.val,Math.max(max(root.left),max(root.right)));
+    }
+
+    private static void preorder(Node root) {
+        if(root==null) return;
+        System.out.print(root.val+" ");
+        preorder(root.left);
+        preorder(root.right);
+    }
+    private static void inorder(Node root) {
+        if(root==null) return;
+        inorder(root.left);
+        System.out.print(root.val+" ");
+        inorder(root.right);
+    }
+    private static void postorder(Node root) {
+        if(root==null) return;
+        postorder(root.left);
+        postorder(root.right);
+        System.out.print(root.val+" ");
+    }
 
 
 
