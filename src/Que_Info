@@ -516,19 +516,19 @@ LC.406. Queue Reconstruction by Height
                                                 [https://www.geeksforgeeks.org/problems/size-of-binary-tree/1]
    MaxMinElement_In_BT                          [https://www.geeksforgeeks.org/problems/max-and-min-element-in-binary-tree/1]
                                                 [LC.222. Count Complete Tree Nodes]             ==>> Check this
-2. LevelOrder           =>See on github and matched to implementations
-2. BTPreOrderTraversal_2ndMethod                [LC.144. Binary Tree Preorder Traversal]       [https://www.geeksforgeeks.org/problems/preorder-traversal/1]
+2. LevelOrder           =>See on github and matched to implementations      =>remove this
+2. BTPreOrderTraversal_2ndMethod            *   [LC.144. Binary Tree Preorder Traversal]       [https://www.geeksforgeeks.org/problems/preorder-traversal/1]            =>Revision Pending Iterative DFS (Page 48)
    LC.94. Binary Tree Inorder Traversal         [https://www.geeksforgeeks.org/problems/inorder-traversal/1]
    LC.145. Binary Tree Postorder Traversal      [https://www.geeksforgeeks.org/problems/postorder-traversal/1]
 3. MirrorTree / Invert Binary Tree              [LC.226. Invert Binary Tree]
                                                 [https://www.geeksforgeeks.org/problems/mirror-tree/1]
 4. IdenticalTrees / Same Tree                   [https://www.geeksforgeeks.org/problems/determine-if-two-trees-are-identical/1]
                                                 [LC.100. Same Tree]
-5. SymmetricTree                                [https://www.geeksforgeeks.org/problems/symmetric-tree/1]
+5. SymmetricTree                         ***    [https://www.geeksforgeeks.org/problems/symmetric-tree/1]
                                                 [LC.101. Symmetric Tree]
-6. PathSum                                      [LC.112. Path Sum]
+6. PathSum                               ***    [LC.112. Path Sum]
                                                 [https://www.geeksforgeeks.org/problems/root-to-leaf-path-sum/1]
-7. RootToLeafPaths                              [https://www.geeksforgeeks.org/problems/root-to-leaf-paths/1]
+7. RootToLeafPaths                       ***    [https://www.geeksforgeeks.org/problems/root-to-leaf-paths/1]
                                                 [LC.257. Binary Tree Paths] **
 
 
