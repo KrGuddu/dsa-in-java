@@ -528,8 +528,8 @@ LC.406. Queue Reconstruction by Height
                                                 [LC.101. Symmetric Tree]
 6. PathSum                               ***    [LC.112. Path Sum]
                                                 [https://www.geeksforgeeks.org/problems/root-to-leaf-path-sum/1]
-7. RootToLeafPaths                       ***    [https://www.geeksforgeeks.org/problems/root-to-leaf-paths/1]
-                                                [LC.257. Binary Tree Paths] **
+7. RootToLeafPaths                       ***    [LC.257. Binary Tree Paths]
+                                         ***    [https://www.geeksforgeeks.org/problems/root-to-leaf-paths/1]
 
 
 Note: See again last 1.30 hours videos of part1
