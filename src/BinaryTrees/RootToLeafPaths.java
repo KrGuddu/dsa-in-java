@@ -1,4 +1,4 @@
-/* Approach: DFS + Recursion + Backtracking (Path Tracking using ArrayList)
+/* Approach (Leetcode): DFS + Recursion + Backtracking (Path Tracking using ArrayList)
 
 ## Question kya keh raha hai?
 Humein binary tree diya hai. Humein root se lekar har leaf node tak ke paths find karne hain aur unhe String format mein return karna hai.
@@ -130,9 +130,58 @@ Yaad rakho: Backtracking ka matlab hai current choice ka kaam complete hone ke b
  */
 
 
+/* For GFG Solution:-
+
+## Why list.addAll(arr)?
+This is the most important difference from LC 257.
+    ArrayList<Integer> list = new ArrayList<>();
+    list.addAll(arr);
+    ans.add(list);
+
+Suppose: arr = [1, 2, 5]
+
+We create a separate copy: list = [1, 2, 5]
+Then: ans.add(list);
+Now ans stores an independent list.
+
+## Why not directly write ans.add(arr)?
+Because arr is the same ArrayList being modified during backtracking.
+If you directly add it, all saved paths would refer to the same changing list, resulting in incorrect output.
+
+
+## Complexity
+Let:
+- N = Total number of nodes.
+- K = Number of leaf nodes.
+- H = Height of the tree.
+
+Complexity	                    Value
+Time Complexity	                O(N + K × H)
+Auxiliary Space	                O(H)
+Output Space	                O(K × H)
+Total Space Complexity	        O(H + K × H)
+
+Note: Total space mein recursion stack aur current path dono O(H) hain. Output mein K paths hain, each containing at most H nodes.
+ */
+
+
+/* LC 257 vs GFG
+Point	            LC 257	                    GFG
+Output	            List<String>	            ArrayList<ArrayList<Integer>>
+Current path	    ArrayList<String>	        ArrayList<Integer>
+Path format	        """1->2->5"""	            [1, 2, 5]
+Save path	        String.join()	            list.addAll(arr)
+Approach	        DFS + Backtracking	        DFS + Backtracking
+
+
+Note: All thing same, Only the path storage/output format changes.
+ */
+
+
 //package BinaryTrees;
 //import java.util.ArrayList;
 //
+////Approach(For Both): DFS + Recursion + Backtracking (Path Tracking using ArrayList)
 //public class RootToLeafPaths {
 //    //GFG (Root to Leaf Paths): https://www.geeksforgeeks.org/problems/root-to-leaf-paths/1
 //    public ArrayList<ArrayList<Integer>> paths(Stacks.Node root) {
@@ -158,21 +207,21 @@ Yaad rakho: Backtracking ka matlab hai current choice ka kaam complete hone ke b
 //
 //    //Leetcode 257. Binary Tree Paths
 //    //Approach: DFS + Recursion + Backtracking (Path Tracking using ArrayList)      [(TC): O(N×H), (AS): O(H), OS: O(N×H)]  =>Check this complexity
-////    public List<String> binaryTreePaths(TreeNode root) {
-////        List<String> ans = new ArrayList<>();           // Stores all root-to-leaf paths
-////        ArrayList<String> arr = new ArrayList<>();      // Stores current path
-////        dfs(root, arr, ans);
-////        return ans;
-////    }
-////    private void dfs(TreeNode root, ArrayList<String> arr, List<String> ans) {
-////        if (root == null) return;                       // If node is null, no path exists.
-////        arr.add(String.valueOf(root.val));              // Add current node to the path.
-////
-////        if (root.left == null && root.right == null) {  // If current node is a leaf, save the complete path.
-////            ans.add(String.join("->", arr));
-////        }
-////        dfs(root.left, arr, ans);                       // Explore left subtree.
-////        dfs(root.right, arr, ans);                      // Explore right subtree.
-////        arr.remove(arr.size() - 1);                     // Backtracking: Remove current node before returning so that other paths do not contain this node unnecessarily.
-////    }
+//    public List<String> binaryTreePaths(TreeNode root) {
+//        List<String> ans = new ArrayList<>();           // Stores all root-to-leaf paths
+//        ArrayList<String> arr = new ArrayList<>();      // Stores current path
+//        dfs(root, arr, ans);
+//        return ans;
+//    }
+//    private void dfs(TreeNode root, ArrayList<String> arr, List<String> ans) {
+//        if (root == null) return;                       // If node is null, no path exists.
+//        arr.add(String.valueOf(root.val));              // Add current node to the path.
+//
+//        if (root.left == null && root.right == null) {  // If current node is a leaf, save the complete path.
+//            ans.add(String.join("->", arr));
+//        }
+//        dfs(root.left, arr, ans);                       // Explore left subtree.
+//        dfs(root.right, arr, ans);                      // Explore right subtree.
+//        arr.remove(arr.size() - 1);               // Backtracking: Remove current node before returning so that other paths do not contain this node unnecessarily.
+//    }
 //}
