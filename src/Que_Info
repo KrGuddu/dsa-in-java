@@ -534,20 +534,21 @@ LC.406. Queue Reconstruction by Height
 
 Note: See again last 1.30 hours videos of part1
 ---------------------------------------------- Part2 -------------------------------------------------------------
-8. BalancedBinaryTreeCheck                      [https://www.geeksforgeeks.org/problems/check-for-balanced-tree/1]          =>this is DP
+8. BalancedBinaryTreeCheck              **      [https://www.geeksforgeeks.org/problems/check-for-balanced-tree/1]          =>this is DP
                                                 [LC.110. Balanced Binary Tree]
-9. DiameterOfBinaryTree                         [https://www.geeksforgeeks.org/problems/diameter-of-binary-tree/1]          =>this is DP
+9. DiameterOfBinaryTree                 **      [https://www.geeksforgeeks.org/problems/diameter-of-binary-tree/1]          =>this is DP
                                                 [LC.543. Diameter of Binary Tree]
-10. BT_RightSideView                            [https://www.geeksforgeeks.org/problems/right-view-of-binary-tree/1]
+10.1. BT_RightSideView                  **      [https://www.geeksforgeeks.org/problems/right-view-of-binary-tree/1]
                                                 [LC.199. Binary Tree Right Side View]
-11. BT_LeftSideView                             [https://www.geeksforgeeks.org/problems/left-view-of-binary-tree/1]
-                                                [Tips: https://leetcode.com/discuss/post/1733771/different-type-of-view-in-binary-tree-by-qk1d/]
-12. LCA_In_BT     [LCA means: lowest common ancestor/purbaj]            ==> Must See & Do Again
-                                                [https://www.geeksforgeeks.org/problems/lowest-common-ancestor-in-a-binary-tree/1]
+   2. BT_LeftSideView                   *       [https://www.geeksforgeeks.org/problems/left-view-of-binary-tree/1]
+                                                [Tips: https://leetcode.com/discuss/post/1733771/different-type-of-view-in-binary-tree-by-qk1d/]    =>[LC Problem not available]
+                                                [https://www.geeksforgeeks.org/problems/top-view-of-binary-tree/1]  [https://www.geeksforgeeks.org/problems/bottom-view-of-binary-tree/1]   =>Both pending
+12. LCA_In_BT     [LCA means: lowest common ancestor/purbaj]
+                                       **       [https://www.geeksforgeeks.org/problems/lowest-common-ancestor-in-a-binary-tree/1]
                                                 [LC.236. Lowest Common Ancestor of a Binary Tree]
-13. MinDistBtw2NodesInBT     [02:03:35]*        [https://www.geeksforgeeks.org/problems/min-distance-between-two-given-nodes-of-a-binary-tree/1]
+13. MinDistBtw2NodesInBT    [02:03:35]   ****   [https://www.geeksforgeeks.org/problems/min-distance-between-two-given-nodes-of-a-binary-tree/1]    =>RA
                                                 [LC.1740. Find Distance in a Binary Tree]           =>Premium Access Only
-                                                [LC.783. Minimum Distance Between BST Nodes]        => Check this isse avi solve krna hai
+                                                [LC.783. Minimum Distance Between BST Nodes]        => Check this isse avi solve krna hai       =>Start from here
 14. FlattenBT_To_LL                             [https://www.geeksforgeeks.org/problems/flatten-binary-tree-to-linked-list/1]
                                                 [LC.114. Flatten Binary Tree to Linked List]
 15. PathsFromRootWithSum         [BST]          [https://www.geeksforgeeks.org/problems/paths-from-root-with-a-specified-sum/1]                 =>pending   =>H.W.
