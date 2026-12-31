@@ -548,11 +548,11 @@ Note: See again last 1.30 hours videos of part1
                                                 [LC.236. Lowest Common Ancestor of a Binary Tree]
 13. MinDistBtw2NodesInBT    [02:03:35]   ****   [https://www.geeksforgeeks.org/problems/min-distance-between-two-given-nodes-of-a-binary-tree/1]    =>RA
                                                 [LC.1740. Find Distance in a Binary Tree]           =>Premium Access Only
-                                                [LC.783. Minimum Distance Between BST Nodes]        => Check this isse avi solve krna hai       =>Start from here
-14. FlattenBT_To_LL                             [https://www.geeksforgeeks.org/problems/flatten-binary-tree-to-linked-list/1]
+                                                [LC.783. Minimum Distance Between BST Nodes]        => Check this isse avi solve krna hai
+14. FlattenBT_To_LL                      **     [https://www.geeksforgeeks.org/problems/flatten-binary-tree-to-linked-list/1]       =>Also in BST
                                                 [LC.114. Flatten Binary Tree to Linked List]
-15. PathsFromRootWithSum         [BST]          [https://www.geeksforgeeks.org/problems/paths-from-root-with-a-specified-sum/1]                 =>pending   =>H.W.
-                                                [LC.113. Path Sum II]   ***
+15. PathsFromRootWithSum      [BST]     **      [https://www.geeksforgeeks.org/problems/paths-from-root-with-a-specified-sum/1]                 =>pending   =>H.W.
+                                        **      [LC.113. Path Sum II]
 16. BTPreOrderTraversal_2ndMethod               [2nd method of que.no. 2nd (preorder, inorder** =>Toughest, postorder)]
     BTInOrderTraversal_2ndMethod                [Que: what is Morris traversal           =>Morris traversal/Inorder]
     BTPostOrderTraversal_2ndMethod
