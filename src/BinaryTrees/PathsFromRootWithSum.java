@@ -34,7 +34,7 @@ Output Space	        Depends on number and length of valid paths
 For a completely skewed tree, worst-case time can be O(n²), because copying a path can take O(h) time at each node.
 
 
-------------- for leetcode ---------------
+------------ for leetcode ---------------
 ## Complexity Analysis
 Let n = number of nodes and h = tree height.
 
