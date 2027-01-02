@@ -145,7 +145,7 @@ public class FlattenBT_To_LL {
 //    }
 
 
-    //Approach2: Preorder Traversal(DFS) using ArrayList.       [TC: O(n), SC: O(n)]        [Technique: Store nodes, then rearrange pointers]
+    //Approach2: Preorder Traversal(DFS) using ArrayList.       [TC: O(n), SC: O(n)]       [Technique: Store nodes, then rearrange pointers]
     public void flatten(Node root) {
         if (root == null) return;
         ArrayList<Node> arr = new ArrayList<>();        // Stores nodes in Preorder Traversal
